@@ -1,0 +1,85 @@
+Version control: is the practice of tracking and managing changes to files over time. It allows teams to collaborate, track the history of changes, and revert to earlier versions if needed. Tools like Git automate this process, preventing lost work and making it easier for multiple people to work on the same project without conflicts. 
+
+version control system_
+1️⃣ Local Version Control System (LVCS)
+
+All version history is stored only on your local machine.
+
+📌 How it works:
+
+You copy files manually or use simple tools that store versions on your system.
+
+📌 Pros:
+
+Very simple
+
+Fast
+
+Works without internet
+
+📌 Cons:
+
+No backup — if your system crashes, everything is lost
+
+Collaboration is almost impossible
+
+2️⃣ Centralized Version Control System (CVCS)
+
+There is one central server where all code and version history are stored.
+Developers commit and update from the central server.
+
+📌 Examples:
+
+SVN (Subversion)
+
+Perforce
+
+CVS
+
+📌 Pros:
+
+Easier collaboration than LVCS
+
+Admin can control access
+
+Simple to learn
+
+📌 Cons:
+
+Single point of failure – if the server goes down, nobody can work
+
+Requires internet/connection always
+
+3️⃣ Distributed Version Control System (DVCS)
+📌 What it is:
+
+Every developer has a full copy of the repository, including full history.
+There is no dependency on a central server.
+
+📌 Examples:
+
+Git
+GitHub
+GitLab
+
+📌 Pros:
+
+No single point of failure
+
+Faster operations (everything is local)
+
+Better branching, merging, collaboration
+
+You can commit offline
+
+📌 Cons:
+
+Slightly complex to understand at first
+
+Storage larger because each developer keeps full repo
+
+Git setup
+1.git --version
+2.download git(https://git-scm.com/install/windows)
+
+The staging area in Git, also known as the "index," is an intermediate space where changes are prepared before being committed to the repository's history. It acts as a buffer between your working directory (where you make changes to files) and the local Git repository.
